@@ -18,7 +18,7 @@ Sārth is a photography-first single-photo gallery with administration tools. Se
 
 ## Pending tasks
 
-- Review this branch; do not merge or deploy without the appropriate approval.
+- Review this branch; merge and production deployment each require separate explicit approval for the specific changes or release.
 - Set up and verify the second Mac independently.
 - Recover the referenced project compendium. The repository currently contains `README.md` and `AGENTS.md` as its existing Markdown documentation; do not invent missing product decisions.
 - Complete the launch checks in `README.md`, including authenticated upload, logo upload and deletion checks in a suitable preview, disabling public signups and explicit release and domain approval.

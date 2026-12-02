@@ -20,9 +20,13 @@ Fetch GitHub, read the latest handover on the relevant remote branch, identify t
 
 Validate the current feature branch, including `npm run build` and relevant flow checks. Confirm the Vercel project and explicitly create a preview deployment; provide its URL and verification results. Do not merge into `main` or deploy to production. Preview currently shares the production-intended Supabase project: avoid destructive checks and do not assume test writes are isolated.
 
+## Merge
+
+Obtain explicit approval to merge the specific reviewed changes. Verify the exact reviewed commit, branch synchronization, build and relevant flow checks. If the changes have changed since review, obtain approval for the updated changes. Merge the approved feature to `main`. This approval does not authorize production deployment; stop after the merge until separate deployment approval is given.
+
 ## Publish
 
-“Publish” approves only the specific changes already reviewed. Verify the exact reviewed commit, branch synchronization, build and relevant flow checks. If the changes have changed since review, obtain approval for the new concrete release. Merge the approved feature to `main`, explicitly deploy the approved release to production, verify it, and record the deployed commit and deployment URL in the handover. Production database migrations and DNS changes require separate explicit approval; destructive database operations also require explicit approval.
+Obtain a separate explicit approval to deploy the specific reviewed release to production. Verify that the exact merged commit and its build and relevant flow checks match the approved release. Explicitly deploy that commit to production, verify it, and record the deployed commit and deployment URL in the handover. Production database migrations and DNS changes require separate explicit approval; destructive database operations also require explicit approval.
 
 ## Generated files
 

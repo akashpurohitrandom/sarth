@@ -15,7 +15,8 @@
 - **Save Progress:** review changes, run relevant validation, update `HANDOVER.md`, commit current work even if unfinished, and push the feature branch. Do not deploy to production.
 - **Resume Development:** fetch GitHub, read `HANDOVER.md`, identify the active branch, synchronize the checkout, summarize completed and pending work and known issues, then continue from the checkpoint.
 - **Preview:** validate the feature branch, explicitly deploy a Vercel preview and provide its URL. Do not merge or deploy to production.
-- **Publish:** treat the request as approval only for the specific reviewed changes. Verify branch synchronization and build status, merge the approved feature into `main`, explicitly deploy that release to production, verify it, and record the deployed commit. Production database migrations and DNS changes require separate explicit approval.
+- **Merge:** require explicit approval to merge the specific reviewed changes. Verify branch synchronization and build status before merging into `main`. A merge approval does not authorize deployment.
+- **Publish:** require a separate explicit approval to deploy the specific reviewed release to production. Verify the exact merged commit and build status, explicitly deploy it, verify the deployment, and record the deployed commit. Production database migrations and DNS changes require separate explicit approval.
 - Follow `DEVELOPMENT.md` for operational details and keep `HANDOVER.md` current.
 
 <!-- BEGIN:nextjs-agent-rules -->
